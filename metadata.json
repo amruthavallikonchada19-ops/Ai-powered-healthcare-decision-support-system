@@ -1,0 +1,6 @@
+{
+  "name": "Healthcare Decision Support System",
+  "description": "An AI-powered healthcare decision support system with patient diagnostics, doctor reviews, admin analytics, and custom medical reports.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
